@@ -1,8 +1,8 @@
 class Animoria < Formula
   desc "Find unused and duplicate visual assets in app and game projects"
   homepage "https://extensions.sxnnysideproject.com/en/animoria/"
-  url "https://github.com/sxnnyside-project/animoria/archive/refs/tags/v2.4.0.tar.gz"
-  sha256 "12676e07fcf73bca9b690416b808d97e5278fc93557088ee6bbf521603d65fa2"
+  url "https://github.com/sxnnyside-project/animoria/archive/refs/tags/v2.4.1.tar.gz"
+  sha256 "e4d417b194f5f99970aeada8555871a1e053418198e4c4d37b12d9aac0565a58"
   license "MIT"
   head "https://github.com/sxnnyside-project/animoria.git", branch: "main"
 
