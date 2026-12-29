@@ -1,8 +1,8 @@
 class Obfusku < Formula
   desc "Symbolic Primacy, Strict Hindley-Milner, Tail-Call-Optimized Language"
   homepage "https://extensions.sxnnysideproject.com/en/obfusku/"
-  url "https://github.com/core-red-project/obfusku/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "1f9f4984b529b543c726978690236fd0bb3fe19b71f751c5706a013dbeaa08d6"
+  url "https://github.com/core-red-project/obfusku/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "401d2c7ffe320281b6eb7341a613fe667e81af06a07245c8329cb7c282fc342d"
   license "MIT"
   head "https://github.com/core-red-project/obfusku.git", branch: "main"
 
